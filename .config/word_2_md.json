@@ -1,6 +1,7 @@
 {
     "input_dir": "C:\\github\\beikuzi.github.io\\article\\word",
     "output_dir": "C:\\github\\beikuzi.github.io\\article\\md",
+    "images_dir": "C:\\github\\beikuzi.github.io\\article\\images",
     "output_format": "markdown",
     "file_patterns": [
         "*.docx"

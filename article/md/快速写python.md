@@ -1,18 +1,18 @@
 官网下安装包，选中这个添加到路径，然后一键或者自定义安装都行
 
-![](./images/快速写python/media/image1.png)
+![](../images/快速写python/media/image1.png)
 
 如果有正确添加路径，那么在cmd里where pip就会正常显示位置
 
-![](./images/快速写python/media/image2.png)
+![](../images/快速写python/media/image2.png)
 
 在cursor中需要选择python解释器，上一步有在环境变量里，cursor就会自动识别位置
 
-![](./images/快速写python/media/image3.png)
+![](../images/快速写python/media/image3.png)
 
 接下来使用这三个脚本+ai就无基础完成一些python项目的开发了
 
-![](./images/快速写python/media/image4.png)\
+![](../images/快速写python/media/image4.png)\
 \
 首先是创建虚拟环境，好处如下：
 
@@ -27,14 +27,14 @@
 这个步骤也可以使用python脚本去实现，我已经用ai写好了脚本，直接执行0_venv.py即可
 
 他会自动下载一个依赖，下载完后会自动创建虚拟环境.venv\
-![](./images/快速写python/media/image5.png)![](./images/快速写python/media/image6.png)
+![](../images/快速写python/media/image5.png)![](../images/快速写python/media/image6.png)
 
 如果是cursor，那么直接使用这个就可以立刻切换到虚拟环境\
-![](./images/快速写python/media/image7.png)\
+![](../images/快速写python/media/image7.png)\
 \
 如果没有选到，那么也可以通过按下ctrl+shift+p ，用python
 的选择解释器进行切换\
-![](./images/快速写python/media/image8.png)
+![](../images/快速写python/media/image8.png)
 
 这样基本的环境就准备好了，然后就可以写python代码。一般可以直接将需求丢给ai，ai会帮你生成代码然后会附带需要安装的依赖列表
 requestments.txt，如果去拉取github仓库等一般也会携带。\
@@ -46,25 +46,25 @@ requestments.txt，如果去拉取github仓库等一般也会携带。\
 
 ai写代码增加头文件时，有可能会再次使用该脚本
 
-![](./images/快速写python/media/image9.png)
+![](../images/快速写python/media/image9.png)
 
 扫描结果如下
 
-![](./images/快速写python/media/image10.png)
+![](../images/快速写python/media/image10.png)
 
 生成出来后需要安装依赖，虽然可以逐个安装或者操作requestments.txt，但安装也可以由py脚本直接完成。执行2_install_import.py
 
 里面默认设置了安装源是清华源来解决国内下载慢问题，需要修改同样也可以到myenv.json
 
-![](./images/快速写python/media/image11.png)
+![](../images/快速写python/media/image11.png)
 
 执行的效果是这样子的
 
-![](./images/快速写python/media/image12.png)
+![](../images/快速写python/media/image12.png)
 
 然后一切完成，点运行就可以启动了
 
-![](./images/快速写python/media/image13.png)
+![](../images/快速写python/media/image13.png)
 
 写python的过程就非常简单了：跟ai对话写程序，如果运行不了问ai，缺依赖执行脚本1_requirements.py再执行2_install_import.py即可。
 

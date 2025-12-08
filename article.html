@@ -549,7 +549,7 @@ function escapeHtml(text) {
 // 加载并应用字体配置
 async function loadFontConfig() {
   try {
-    const res = await fetch('/config.json', { cache: 'no-store' });
+    const res = await fetch('/.config/blog_config.json', { cache: 'no-store' });
     if (!res.ok) return;
     
     const config = await res.json();

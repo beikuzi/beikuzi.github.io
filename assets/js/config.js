@@ -47,7 +47,7 @@ export const sidebarConfig = {
 // 从配置文件加载设置
 export const loadConfig = async () => {
   try {
-    const response = await fetch('/config.json', { cache: 'no-store' });
+    const response = await fetch('/.config/blog_config.json', { cache: 'no-store' });
     if (!response.ok) return null;
     
     const config = await response.json();
