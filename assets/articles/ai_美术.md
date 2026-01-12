@@ -6,7 +6,7 @@ https://hunyuan.tencent.com/realtimeImage
 
 特点是生成速度极快，他的产图速度能比网络传输还快，可以产生非常好的画风效果（能有更柔和的光影，神态细节也能很丰富），但提示词不一定全都生效，难以准确控制（尤其是提示词一长），有严苛的提示词限制，指定人物名字基本不会生效。
 
-![腾讯混元示例](../images/ai_美术/media/image1.webp)
+![腾讯混元示例](./images/ai_美术/media/image1.webp)
 
 ## Nano Banana
 
@@ -18,7 +18,7 @@ https://www.bilibili.com/video/BV16zSEBGEwM
 
 <https://prompt.vioaki.xyz/>
 
-![Nano Banana示例](../images/ai_美术/media/image2.webp)
+![Nano Banana示例](./images/ai_美术/media/image2.webp)
 
 ## SD WebUI
 
@@ -41,19 +41,19 @@ SD WebUI的特点是能用提示词更为精准的控制需要的东西，并且
 这些是我在三年前的生成，可以在我的github上查看，现在的ai生成的品质已经远远超过当时（存在nsfw）：
 https://github.com/beikuzi/showcase/tree/main/ai%E7%94%9F%E6%88%90/ai%E7%BB%98%E7%94%BB
 
-![SD WebUI界面](../images/ai_美术/media/image3.webp)
+![SD WebUI界面](./images/ai_美术/media/image3.webp)
 
 ## GPT图像生成
 
 直接和ChatGPT对话即可。效果不错，生成速度中等偏快，要plus会员，可以指定进行差分微调，而且也可以要求他模仿风格，宽高比例也能指定。存在提示词限制，并且无法直接指定要求生成有版权人物。
 
-![GPT生成示例](../images/ai_美术/media/image4.webp)
+![GPT生成示例](./images/ai_美术/media/image4.webp)
 
 ## ComfyUI
 
 工作流，没用过，很适合脚本等自动化流程，而且流程也可以让ai去写。按照我目前的美术需求，暂时没有那么高的需求，部署复杂，以后可能会用。秋叶b站也提供了一键部署包。
 
-![ComfyUI界面](../images/ai_美术/media/image5.webp)
+![ComfyUI界面](./images/ai_美术/media/image5.webp)
 
 ## 3D模型
 
