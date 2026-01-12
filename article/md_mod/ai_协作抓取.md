@@ -12,7 +12,7 @@
 
 让AI自己生成美术提示词，自己调用这些美术AI工具脚本进行生成和后处理，然后再AI自己拿回来拼，实现美术全自动的第一步。
 
-![AI协作抓取示例](../images/ai_协作抓取/media/image1.webp)
+![AI协作抓取示例](./images/ai_协作抓取/media/image1.webp)
 
 ## 优势在哪
 
@@ -28,13 +28,13 @@
 
 但是，对于AI来说，高效检索，理解混淆代码并不是很难，而且大量需要复现尝试时，AI能帮手快速验证流程。
 
-![传统方式对比](../images/ai_协作抓取/media/image2.webp)
+![传统方式对比](./images/ai_协作抓取/media/image2.webp)
 
 当然，这个思路也容易能拿去做不合法的事情，所以网上近乎是没有资料的。这个是我和AI一起搓出来的工具。
 
-![工具界面](../images/ai_协作抓取/media/image3.webp)
+![工具界面](./images/ai_协作抓取/media/image3.webp)
 
-![工具示例](../images/ai_协作抓取/media/image4.webp)
+![工具示例](./images/ai_协作抓取/media/image4.webp)
 
 ## 简述设计思路
 
@@ -45,10 +45,10 @@
 
 然后就可以让AI配合了，拉起服务，借助脚本记录捕获信息，AI用浏览器MCP去访问网址，全自动操作来协同作战。
 
-![协同作战流程](../images/ai_协作抓取/media/image5.webp)
+![协同作战流程](./images/ai_协作抓取/media/image5.webp)
 
 中间过程交给AI就行了，如果有AI不能复现的步骤，或者需要登录的就人类手动帮一下，复现全流程，需要可以打点记录，中途有什么现象记得跟AI交代。
 
-![浏览器MCP示例](../images/ai_协作抓取/media/image6.webp)
+![浏览器MCP示例](./images/ai_协作抓取/media/image6.webp)
 
 然后实现脚本的时候就可以直接用稳定API，根据情况有需要也可以用浏览器模拟，通过MCP配置无头模式headless就可以实现无界面的自动化操作了。

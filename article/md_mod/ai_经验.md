@@ -94,7 +94,7 @@ Cursor自己练的模型，不太行。
 
 有些手机类型在软件商店会没有一些ai应用（比如小米手机的谷歌商店就像是改过的，chatgpt就没有）。
 
-![手机ChatGPT应用截图](../images/ai_经验/media/image1.webp)
+![手机ChatGPT应用截图](./images/ai_经验/media/image1.webp)
 
 ## Notion
 
@@ -110,7 +110,7 @@ Api接口拿去做一些自动化工作流可能比较有用。
 
 （43内网的博客我有写具体说明）
 
-![Notion界面截图](../images/ai_经验/media/image2.webp)
+![Notion界面截图](./images/ai_经验/media/image2.webp)
 
 ## Copilot + 手机端GitHub
 
@@ -120,4 +120,4 @@ Api接口拿去做一些自动化工作流可能比较有用。
 
 GPT codex的质量不行，暂时还不建议用，做一些简单功能到还合适，大量界面没有中文。
 
-![Copilot手机端截图](../images/ai_经验/media/image3.webp)
+![Copilot手机端截图](./images/ai_经验/media/image3.webp)
