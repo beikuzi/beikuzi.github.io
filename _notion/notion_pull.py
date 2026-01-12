@@ -314,16 +314,18 @@ class NotionPuller:
                     url = ''
                 caption = self._extract_text(img_data.get('caption', []))
                 if url:
-                    # 将 GitHub Pages 绝对路径转回相对路径
+                    # 将 GitHub Pages 绝对路径转回相对路径（md文件在md子目录中，所以用../）
                     if url.startswith(GITHUB_PAGES_BASE):
-                        local_url = "." + url[len(GITHUB_PAGES_BASE):]
+                        # 从 https://xxx/assets/articles/images/... 提取 /images/... 部分
+                        relative_part = url[len(GITHUB_PAGES_BASE):]
+                        local_url = ".." + relative_part
                         md_lines.append(f"![{caption}]({local_url})")
                     # 检测 Notion 托管的图片，准备下载
                     elif is_notion_image_url(url):
                         self.image_counter += 1
                         filename = get_image_filename(url, self.image_counter)
-                        # 生成本地路径：./images/文章名/media/filename
-                        local_path = f"./images/{self.current_article_title}/media/{filename}"
+                        # 生成本地路径：../images/文章名/media/filename（因为md文件在md子目录中）
+                        local_path = f"../images/{self.current_article_title}/media/{filename}"
                         # 记录需要下载的图片
                         self.images_to_download.append({
                             'url': url,

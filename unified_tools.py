@@ -476,11 +476,14 @@ def task_deploy(config: dict, log_callback: Callable, progress_callback: Callabl
     
     stats = {"md_copied": 0, "md_overwritten": 0, "images_copied": 0}
     
-    # 1. 复制 MD 文件
-    log_callback(f"\n📄 复制 MD 文件...")
+    # 1. 复制 MD 文件到 md 子目录
+    md_output = output / "md"
+    md_output.mkdir(parents=True, exist_ok=True)
+    
+    log_callback(f"\n📄 复制 MD 文件到 md/ 子目录...")
     md_files = list(input_md.glob("*.md"))
     for md_file in md_files:
-        shutil.copy2(md_file, output / md_file.name)
+        shutil.copy2(md_file, md_output / md_file.name)
         log_callback(f"  ✓ {md_file.name}")
         stats["md_copied"] += 1
     
@@ -527,11 +530,11 @@ def task_deploy(config: dict, log_callback: Callable, progress_callback: Callabl
     
     progress_callback(60)
     
-    # 3. 覆盖修改的 MD 文件
+    # 3. 覆盖修改的 MD 文件（到 md 子目录）
     if input_mod.exists():
         log_callback(f"\n📝 检查修改目录...")
         for mod_file in input_mod.glob("*.md"):
-            dest = output / mod_file.name
+            dest = md_output / mod_file.name
             if dest.exists():
                 log_callback(f"  ⚡ 覆盖: {mod_file.name}")
                 stats["md_overwritten"] += 1

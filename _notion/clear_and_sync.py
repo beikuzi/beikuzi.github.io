@@ -295,10 +295,8 @@ class NotionAPI:
                     if url.startswith('http://') or url.startswith('https://'):
                         blocks.append(self._image_block(url, alt))
                     elif url.startswith('./images/') or url.startswith('../images/'):
-                        if url.startswith('./'):
-                            absolute_url = GITHUB_PAGES_BASE + url[1:]
-                        else:
-                            absolute_url = GITHUB_PAGES_BASE + '/images/' + url.split('/images/', 1)[-1]
+                        # md文件在md子目录，图片路径是../images/，统一转换为GitHub Pages绝对路径
+                        absolute_url = GITHUB_PAGES_BASE + '/images/' + url.split('/images/', 1)[-1]
                         blocks.append(self._image_block(absolute_url, alt))
                     else:
                         blocks.append(self._paragraph_block(f"📷 [图片: {url}]"))
@@ -452,8 +450,8 @@ def main():
     api.clear_page(parent_id)
     print()
     
-    # 2. 获取文章
-    articles_dir = PROJECT_ROOT / deploy_config.get('output', 'assets/articles')
+    # 2. 获取文章（从 md 子目录）
+    articles_dir = PROJECT_ROOT / deploy_config.get('output', 'assets/articles') / "md"
     md_files = list(articles_dir.glob("*.md"))
     
     print(f"📚 找到 {len(md_files)} 篇文章:")

@@ -144,8 +144,10 @@ export function extractFirstImage(mdContent, title) {
   
   let imgPath = imgMatch[1].trim();
   
-  // 处理相对路径
-  if (imgPath.startsWith('./')) {
+  // 处理相对路径 - md文件在md子目录，图片路径是../images/
+  if (imgPath.startsWith('../images/')) {
+    imgPath = imgPath.substring(3); // 去掉 ../，变成 images/xxx
+  } else if (imgPath.startsWith('./')) {
     imgPath = imgPath.substring(2);
   }
   
@@ -164,7 +166,8 @@ export function extractFirstImage(mdContent, title) {
  */
 export async function loadArticleFirstImage(title) {
   try {
-    const res = await fetch(`/assets/articles/${encodeURIComponent(title)}.md`, { cache: 'no-store' });
+    // md文件在md子目录
+    const res = await fetch(`/assets/articles/md/${encodeURIComponent(title)}.md`, { cache: 'no-store' });
     if (!res.ok) return null;
     const content = await res.text();
     const imageUrl = extractFirstImage(content, title);

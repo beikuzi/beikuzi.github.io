@@ -2,9 +2,9 @@
 
 > 将本地代码与 Notion 双向同步，借助 Notion AI 提升开发效率
 
-![](./images/Notion同步工具使用指南/media/image.png)
+![](../images/Notion同步工具使用指南/media/image.png)
 
-![](./images/Notion同步工具使用指南/media/image2.png)
+![](../images/Notion同步工具使用指南/media/image2.png)
 
 ---
 

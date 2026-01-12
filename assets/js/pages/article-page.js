@@ -44,7 +44,8 @@ async function loadMarked() {
  * @param {string} title - 文章标题（同时也是文件名）
  */
 async function loadArticleContent(title) {
-  const articleUrl = `/assets/articles/${encodeURIComponent(title)}.md`;
+  // md文件在md子目录
+  const articleUrl = `/assets/articles/md/${encodeURIComponent(title)}.md`;
   
   try {
     const res = await fetch(articleUrl, { cache: 'no-store' });
@@ -64,9 +65,9 @@ async function loadArticleContent(title) {
  * @param {string} title - 文章标题
  */
 function fixImagePaths(html, title) {
-  // 将相对路径 ./images/xxx 转换为绝对路径 /assets/articles/images/xxx
+  // md文件在md子目录，图片路径是../images/，转换为绝对路径 /assets/articles/images/
   return html.replace(
-    /src="\.\/images\//g,
+    /src="\.\.\/images\//g,
     'src="/assets/articles/images/'
   );
 }
